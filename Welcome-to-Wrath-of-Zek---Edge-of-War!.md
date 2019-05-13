@@ -3,7 +3,6 @@
 The world is torn by war and conflict after being cursed by the house of Zek. History seems to be repeating itself...
 
 ## Server Information
-***
 
 ## Expansion
 
@@ -29,16 +28,4 @@ Experience is more easily gained than usual. Experience can be gained from the f
 
 There is a slight base increase in experience and group experience modifiers. 
 
-For each finished Alternative Advancement quest an additional experience modifier is given. 
-
-
-
-
-**PvP Mode:** 
-
-
-
-
-
-
-The world is based on EverQuest Classic
+For each finished Alternative Advancement quest an additional experience modifier is given.
