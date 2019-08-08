@@ -18,11 +18,11 @@ Characters can start a quest at level 60 which will reset them to level 1. After
 
 Experience is more easily gained than usual. Experience can be gained from the following scenarios:
 
+* Attaining skill points
+* Crafting items
+* Finishing quests
 * Killing mobs
 * Killing players
-* Gaining skill points
-* Finishing quests
-* Creating trade skill items
 
 ### Modifiers
 
