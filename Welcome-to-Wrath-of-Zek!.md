@@ -6,7 +6,7 @@ The world is torn by war and conflict after being cursed by the house of Zek. Hi
 
 ## Expansion
 
-The server will be released with classic world only, with a max level of 60. Characters can enable the possibility to gain Alternative Advancement points up until Shadows of Luclin through quest.
+The server will be released with classic world only, with a max level of 60. Characters can enable the possibility to gain Alternative Advancement points up until Shadows of Luclin through a quest.
 
 ## Levels, Experience & Modifiers
 
@@ -16,7 +16,7 @@ Characters can start a quest at level 60 which will reset them to level 1. After
 
 ### Experience
 
-Experience is more easily gained than usual. Experience can be gained from the following scenarios:
+Experience can be gained from the following scenarios:
 
 * Attaining skill points
 * Crafting items
@@ -26,6 +26,8 @@ Experience is more easily gained than usual. Experience can be gained from the f
 
 ### Modifiers
 
-There is a slight base increase in experience and group experience modifiers. 
+There is a slight increase in experience and group experience modifiers. 
 
 For each finished Alternative Advancement quest an additional experience modifier is given.
+
+
