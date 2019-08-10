@@ -4,7 +4,7 @@ The world is torn by war and conflict after being cursed by the house of Zek. Hi
 
 ## Server Information
 
-## Expansion
+## Expansions
 
 The server will be released with classic world only, with a max level of 60. Characters can enable the possibility to gain Alternative Advancement points up until Shadows of Luclin through a quest.
 
@@ -30,4 +30,5 @@ There is a slight increase in experience and group experience modifiers.
 
 For each finished Alternative Advancement quest an additional experience modifier is given.
 
+### PvP
 
